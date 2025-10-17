@@ -1,4 +1,3 @@
-# Dev Build Instructions
 ## Dependencies Required
 1. npm 
 2. expo
