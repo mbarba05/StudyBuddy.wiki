@@ -2,22 +2,20 @@
 ## Dependencies Required
 npm, expo
 For android dev build we need Java as well installed. You can check if you do by `java --version`
-> For windows download here: https://adoptium.net/temurin/releases
-> For IOS you can use Homebrew to install.
+> For Windows download here: https://adoptium.net/temurin/releases. For Mac you can use Homebrew to install.
 > Make sure to set the JAVA_HOME env var to the path that you installed it to.
 
-## After cloning a fresh build:
+## After git cloning a fresh build:
 `npm install`
-`npx expo prebuild` This will generate the ios and android folders which are required for dev builds
-Create .env file in project root and put the keys (in Discord).
+`npx expo prebuild` This will generate the ios and android folders which are required for dev builds. Create .env file in project root and put the keys (in Discord).
 
 ## Android Emulator:
-Download Android Studio along with a phone emulator 
-Open android studio, find the SDK manager, copy the Android SDK path name.
-In the /android directory, make a 'local.properties' and put `sdk.dir=_pathname_` (the path you just copied). 
-You might need to change the '/' to '//' on the sdk path if you get an error when building.
-Open desired emulator in Android Studio. I like to wipe the data every time I redownload a build.
-`npx expo run:android` to start downloading and bundling the app to the emulator.
+1. Download Android Studio along with a phone emulator .
+2. Open android studio, find the SDK manager, copy the Android SDK path name.
+3. In the /android directory, make a 'local.properties' and put `sdk.dir=_pathname_` (the path you just copied). 
+> You might need to change the '/' to '//' on the sdk path if you get an error when building.
+4. Open desired emulator in Android Studio. I like to wipe the data every time I redownload a build.
+5. `npx expo run:android` to start downloading and bundling the app to the emulator.
 
 ## IOS Simulator
 Make sure Xcode is installed with an up to date IOS version.
