@@ -6,10 +6,11 @@ For android dev build we need Java as well installed. You can check if you do by
 > For IOS you can use Homebrew to install.
 > Make sure to set the JAVA_HOME env var to the path that you installed it to.
 
-After cloning a fresh build:
+## After cloning a fresh build:
 `npm install`
-`npx expo prebuild`: this will generate the ios and android folders which are required for dev builds
+`npx expo prebuild` This will generate the ios and android folders which are required for dev builds
 Create .env file in project root and put the keys (in Discord).
+
 ## Android Emulator:
 Download Android Studio along with a phone emulator 
 Open android studio, find the SDK manager, copy the Android SDK path name.
