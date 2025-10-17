@@ -1,7 +1,8 @@
 # Dev Build Instructions
 ## Dependencies Required
-npm, expo
-For android dev build we need Java as well installed. You can check if you do by `java --version`
+1. npm 
+2. expo
+3. For android dev build we need Java as well installed. You can check if you do by `java --version`
 > For Windows download here: https://adoptium.net/temurin/releases. For Mac you can use Homebrew to install.
 > Make sure to set the JAVA_HOME env var to the path that you installed it to.
 
