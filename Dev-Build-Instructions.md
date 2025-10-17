@@ -13,7 +13,7 @@
 ## Android Emulator:
 1. Download Android Studio along with a phone emulator .
 2. Open android studio, find the SDK manager, copy the Android SDK path name.
-3. In the /android directory, make a 'local.properties' and put `sdk.dir=_pathname_` (the path you just copied). 
+3. In the /android directory, make a 'local.properties' and put `sdk.dir=pathname` (the path you just copied instead of pathname). 
 > You might need to change the '/' to '//' on the sdk path if you get an error when building.
 4. Open desired emulator in Android Studio. I like to wipe the data every time I redownload a build.
 5. `npx expo run:android` to start downloading and bundling the app to the emulator.
