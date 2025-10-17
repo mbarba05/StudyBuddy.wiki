@@ -7,8 +7,9 @@
 > Make sure to set the JAVA_HOME env var to the path that you installed it to.
 
 ## After git cloning a fresh build:
-`npm install`
-`npx expo prebuild` This will generate the ios and android folders which are required for dev builds. Create .env file in project root and put the keys (in Discord).
+1. `npm install`
+2. `npx expo prebuild` This will generate the ios and android folders which are required for dev builds. 
+3. Create .env file in project root and put the keys (in Discord).
 
 ## Android Emulator:
 1. Download Android Studio along with a phone emulator .
@@ -19,10 +20,12 @@
 5. `npx expo run:android` to start downloading and bundling the app to the emulator.
 
 ## IOS Simulator
-Make sure Xcode is installed with an up to date IOS version.
-`npx expo run:ios`
+1. Make sure Xcode is installed with an up to date IOS version.
+2. `npx expo run:ios`
 
-If all goes well the app should run, if not, look up your errors and you can find a way around it.
+## Notes
+
+If all goes well the app should run, if not, look up your errors and you can find a way around it. If you get stuck ask in the Discord.
 
 After using `npx expo run` the first time, you can use `npx expo start` then press `s` to switch to a dev build, then the letter for desired platform.
 
